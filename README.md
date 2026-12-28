@@ -28,5 +28,8 @@ This is my own referral code, posted with my permission, so I also receive the r
 
 ## Also shared on
 
-- https://museai-code.com/ (community invite board)
++ https://museai-code.com/ (community invite board, submitted 2026-12-28, awaiting review)
+- https://muse.eplus.dev/codes/CWU9MU/ (published 2026-12-28 via [ePlus-DEV/muse-invite-hub#6413](https://github.com/ePlus-DEV/muse-invite-hub/issues/6413))
+- https://github.com/plank-bbbl/muse-invite-codes/pull/45 (PR to invite-code wall)
+- https://github.com/iamaanahmad/everything-muse/issues/15 (community directory submission)
 - https://github.com/aiconvg/muse-invite-code
