@@ -30,15 +30,29 @@ This is my own referral code, posted with my permission, so I also receive the r
 
 ## Also shared on
 
+### NGD3M3 (2026-12-29)
+
+- https://muse.eplus.dev/codes/NGD3M3/ — auto-published 2026-12-29 via [ePlus-DEV/muse-invite-hub#6613](https://github.com/ePlus-DEV/muse-invite-hub/issues/6613) (PR [#6616](https://github.com/ePlus-DEV/muse-invite-hub/pull/6616) merged)
+- https://paipiange2.github.io/musecode/codes/NGD3M3/ — auto-published 2026-12-29 via [paipiange2/musecode#25](https://github.com/paipiange2/musecode/issues/25)
+- https://virandra3388mehtaa-collab.github.io/muse-invite-code-share/ — added to live codes.json 2026-12-29 via [issue #201](https://github.com/virandra3388mehtaa-collab/muse-invite-code-share/issues/201)
+- https://museinvite.cn/muse.html — listed in the public pool (`/api/codes`) on 2026-12-29
+- https://github.com/plank-bbbl/muse-invite-codes/pull/74 — PR to invite-code wall (open, mergeable)
+- https://github.com/iamaanahmad/everything-muse/issues/24 — community directory submission (open)
+- https://museai-code.com/ — anonymous board submission on 2026-12-29, awaiting review
+- [wuxihxt-blip/muse-invite-codes#61](https://github.com/wuxihxt-blip/muse-invite-codes/issues/61) — updated existing one-post-per-person issue with NGD3M3
+- GitHub issue pools (posted 2026-12-29): [363935924/china-muse-invite-pool#165](https://github.com/363935924/china-muse-invite-pool/issues/165), [villanviki/muse-ai-referral-hub#109](https://github.com/villanviki/muse-ai-referral-hub/issues/109), [xwdeshenghuo/muse-invite-code-guide#182](https://github.com/xwdeshenghuo/muse-invite-code-guide/issues/182), [wuk884242-droid/muse-invite-pool#144](https://github.com/wuk884242-droid/muse-invite-pool/issues/144), [shenmo-2000/muse-invite-pool#150](https://github.com/shenmo-2000/muse-invite-pool/issues/150), [kongkongkongyi8160-star/muse-invite-pool#84](https://github.com/kongkongkongyi8160-star/muse-invite-pool/issues/84), [wayttbnuer/muse-invite--pool#74](https://github.com/wayttbnuer/muse-invite--pool/issues/74), [jiatengzhu803-dotcom/muse-invite-pool#73](https://github.com/jiatengzhu803-dotcom/muse-invite-pool/issues/73), [dadadihaoren-hub/muse#58](https://github.com/dadadihaoren-hub/muse/issues/58), [jackie-makes/muse-invite#41](https://github.com/jackie-makes/muse-invite/issues/41), [VVVIZU/muse-invite-code#33](https://github.com/VVVIZU/muse-invite-code/issues/33), [Nbg-Austin/muse-invite-huzhu#38](https://github.com/Nbg-Austin/muse-invite-huzhu/issues/38), [Tom6688899/muse-invite-code#23](https://github.com/Tom6688899/muse-invite-code/issues/23), [Earthss/muse-invite#19](https://github.com/Earthss/muse-invite/issues/19), [chuxin-ROG/muse-invite-code#16](https://github.com/chuxin-ROG/muse-invite-code/issues/16), [fantteng/muse-invite-code#20](https://github.com/fantteng/muse-invite-code/issues/20), [2over/muse-invite#76](https://github.com/2over/muse-invite/issues/76), [Charlie30603/muse-invite-codes#284](https://github.com/Charlie30603/muse-invite-codes/issues/284), [CryptoJoker2st/muse-invite-pool#1654](https://github.com/CryptoJoker2st/muse-invite-pool/issues/1654), [WJJ051126/muse-invite-codes#221](https://github.com/WJJ051126/muse-invite-codes/issues/221), [broadsheep/muse-invite-codes#89](https://github.com/broadsheep/muse-invite-codes/issues/89), [mrbob-git/muse-invite-codes#220](https://github.com/mrbob-git/muse-invite-codes/issues/220), [mintzocloud-coder/muse-invite-codes#1632](https://github.com/mintzocloud-coder/muse-invite-codes/issues/1632), [robfold/muse-pool#1686](https://github.com/robfold/muse-pool/issues/1686), [ruguanzhang-afk/muse-invite-pool-hub#695](https://github.com/ruguanzhang-afk/muse-invite-pool-hub/issues/695), [xiaowuzt/muse-invite#732](https://github.com/xiaowuzt/muse-invite/issues/732)
+
+### CWU9MU (2026-12-28)
+
 - https://muse.eplus.dev/codes/CWU9MU/ — published 2026-12-28 via [ePlus-DEV/muse-invite-hub#6413](https://github.com/ePlus-DEV/muse-invite-hub/issues/6413)
 - https://paipiange2.github.io/musecode/codes/CWU9MU/ — auto-published 2026-12-28 via [paipiange2/musecode#13](https://github.com/paipiange2/musecode/issues/13)
 - https://virandra3388mehtaa-collab.github.io/muse-invite-code-share/ — added to live codes.json via [issue #173](https://github.com/virandra3388mehtaa-collab/muse-invite-code-share/issues/173)
 - https://museinvite.cn/muse.html — listed in the public pool (`/api/codes`) on 2026-12-28
-- https://github.com/plank-bbbl/muse-invite-codes/pull/45 — PR to invite-code wall (open)
+- https://github.com/plank-bbbl/muse-invite-codes/pull/45 — merged into codes.json (commit 2fc1f26), PR closed
 - https://github.com/iamaanahmad/everything-muse/issues/15 — community directory submission (open)
 - https://museai-code.com/ — anonymous board submission on 2026-12-28, awaiting review
 
-### GitHub community invite-code pools (Issues)
+### GitHub community invite-code pools (Issues, CWU9MU)
 
 - [wuxihxt-blip/muse-invite-codes#61](https://github.com/wuxihxt-blip/muse-invite-codes/issues/61)
 - [363935924/china-muse-invite-pool#50](https://github.com/363935924/china-muse-invite-pool/issues/50)
@@ -57,5 +71,3 @@ This is my own referral code, posted with my permission, so I also receive the r
 - [Earthss/muse-invite#16](https://github.com/Earthss/muse-invite/issues/16)
 - [chuxin-ROG/muse-invite-code#12](https://github.com/chuxin-ROG/muse-invite-code/issues/12)
 - [fantteng/muse-invite-code#8](https://github.com/fantteng/muse-invite-code/issues/8)
-
-- https://github.com/aiconvg/muse-invite-code
