@@ -1,20 +1,22 @@
-# Muse Invite Code — CWU9MU
+# Muse Invite Codes — NGD3M3 / CWU9MU
 
-> My personal Muse (Meta's personal AI agent) invite code, shared for free.
+> My personal Muse (Meta's personal AI agent) invite codes, shared for free.
 
-## Invite code
+## Invite codes
 
-```
-CWU9MU
-```
+| Code | Shared on | Status |
+|---|---|---|
+| `NGD3M3` | 2026-12-29 | Unverified — check in Muse |
+| `CWU9MU` | 2026-12-28 | Unverified — check in Muse |
 
 ## How to redeem
+
 
 1. Sign up at <https://muse.ai/join>.
 2. Within **48 hours** of joining, redeem the code manually:
    - Web: `Settings` -> `General` -> `Usage` -> `Redeem invite code`
    - App: `Settings` -> `Redeem referral code` (some versions show `Redeem token`)
-3. Paste `CWU9MU` and confirm.
+3. Paste `NGD3M3` (or `CWU9MU`) and confirm.
 
 Opening the join link alone does **not** apply the code — it must be entered in Settings. One code per account, and the redeem entry disappears after 48 hours.
 
