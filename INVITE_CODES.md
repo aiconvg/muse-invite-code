@@ -2,6 +2,7 @@
 
 | Code | Shared by | Submitted | Status | Source |
 |---|---|---|---|---|
+| `NGD3M3` | [@aiconvg](https://github.com/aiconvg) | 2026-12-29 | Unverified | [Repository README](https://github.com/aiconvg/muse-invite-code#readme) |
 | `CWU9MU` | [@aiconvg](https://github.com/aiconvg) | 2026-12-28 | Unverified | [Repository README](https://github.com/aiconvg/muse-invite-code#readme) |
 
 Counts and statuses are community reports, not live Muse verification. Only Muse can confirm whether a code can be redeemed.
