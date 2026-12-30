@@ -1,4 +1,4 @@
-# Muse Invite Codes — Q8TRYN / I0BMWQ / NGD3M3 / CWU9MU
+# Muse Invite Codes — RXM4EZ / Q8TRYN / I0BMWQ / NGD3M3 / CWU9MU
 
 > My personal Muse (Meta's personal AI agent) invite codes, shared for free.
 
@@ -6,6 +6,7 @@
 
 | Code | Shared on | Status |
 |---|---|---|
+| `RXM4EZ` | 2026-12-30 | Unverified — check in Muse |
 | `Q8TRYN` | 2026-12-30 | Unverified — check in Muse |
 | `I0BMWQ` | 2026-12-29 | Unverified — check in Muse |
 | `NGD3M3` | 2026-12-29 | Unverified — check in Muse |
@@ -18,7 +19,7 @@
 2. Within **48 hours** of joining, redeem the code manually:
    - Web: `Settings` -> `General` -> `Usage` -> `Redeem invite code`
    - App: `Settings` -> `Redeem referral code` (some versions show `Redeem token`)
-3. Paste `Q8TRYN` (or `I0BMWQ`, `NGD3M3`, `CWU9MU`) and confirm.
+3. Paste `RXM4EZ` (or `Q8TRYN`, `I0BMWQ`, `NGD3M3`, `CWU9MU`) and confirm.
 
 Opening the join link alone does **not** apply the code — it must be entered in Settings. One code per account, and the redeem entry disappears after 48 hours.
 
