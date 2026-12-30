@@ -34,7 +34,7 @@ This is my own referral code, posted with my permission, so I also receive the r
 
 ### Q8TRYN (2026-12-30)
 
-- https://muse.eplus.dev/codes/Q8TRYN/ — auto-published 2026-12-30 via [ePlus-DEV/muse-invite-hub#6856](https://github.com/ePlus-DEV/muse-invite-hub/issues/6856) (PR [#6857](https://github.com/ePlus-DEV/muse-invite-hub/pull/6857) merged)
+- https://muse.eplus.dev/codes/Q8TRYN/ — added to catalog 2026-12-30 via [ePlus-DEV/muse-invite-hub#6856](https://github.com/ePlus-DEV/muse-invite-hub/issues/6856) (PR [#6857](https://github.com/ePlus-DEV/muse-invite-hub/pull/6857) merged, commit 5e84e19f; Pages deploy still pending at check)
 - https://paipiange2.github.io/musecode/codes/Q8TRYN/ — auto-published 2026-12-30 via [paipiange2/musecode#37](https://github.com/paipiange2/musecode/issues/37)
 - https://virandra3388mehtaa-collab.github.io/muse-invite-code-share/ — added to live codes.json 2026-12-30 via [issue #215](https://github.com/virandra3388mehtaa-collab/muse-invite-code-share/issues/215)
 - https://museinvite.cn/muse.html — listed in the public pool (`/api/codes`) on 2026-12-30
