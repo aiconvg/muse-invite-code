@@ -33,6 +33,41 @@ This is my own referral code, posted with my permission, so I also receive the r
 
 ## Also shared on
 
+### Continuation round (2027-01-01) — I0BMWQ / Q8TRYN / RXM4EZ
+
+Posted all three codes to 30 more active GitHub pools (90 issues):
+
+- pranav-more/builtwithmuse: [I0BMWQ#218](https://github.com/pranav-more/builtwithmuse/issues/218), [Q8TRYN#219](https://github.com/pranav-more/builtwithmuse/issues/219), [RXM4EZ#220](https://github.com/pranav-more/builtwithmuse/issues/220)
+- suger-suger/muse-invite-pool: [I0BMWQ#113](https://github.com/suger-suger/muse-invite-pool/issues/113), [Q8TRYN#114](https://github.com/suger-suger/muse-invite-pool/issues/114), [RXM4EZ#115](https://github.com/suger-suger/muse-invite-pool/issues/115)
+- judehart90/muse-referral-codes: [I0BMWQ#89](https://github.com/judehart90/muse-referral-codes/issues/89), [Q8TRYN#90](https://github.com/judehart90/muse-referral-codes/issues/90), [RXM4EZ#91](https://github.com/judehart90/muse-referral-codes/issues/91)
+- q95nhftvz7-coder/muse-invite-pool: [I0BMWQ#82](https://github.com/q95nhftvz7-coder/muse-invite-pool/issues/82), [Q8TRYN#83](https://github.com/q95nhftvz7-coder/muse-invite-pool/issues/83), [RXM4EZ#84](https://github.com/q95nhftvz7-coder/muse-invite-pool/issues/84)
+- Jzh199601/muse-invite-pool: [I0BMWQ#53](https://github.com/Jzh199601/muse-invite-pool/issues/53), [Q8TRYN#54](https://github.com/Jzh199601/muse-invite-pool/issues/54), [RXM4EZ#55](https://github.com/Jzh199601/muse-invite-pool/issues/55)
+- livehubglasgow-oss/muse-referral-codes: [I0BMWQ#56](https://github.com/livehubglasgow-oss/muse-referral-codes/issues/56), [Q8TRYN#57](https://github.com/livehubglasgow-oss/muse-referral-codes/issues/57), [RXM4EZ#58](https://github.com/livehubglasgow-oss/muse-referral-codes/issues/58)
+- sasa51511/muse-codes-bot: [I0BMWQ#29](https://github.com/sasa51511/muse-codes-bot/issues/29), [Q8TRYN#30](https://github.com/sasa51511/muse-codes-bot/issues/30), [RXM4EZ#31](https://github.com/sasa51511/muse-codes-bot/issues/31)
+- sunguozhen89/muse-invite-code: [I0BMWQ#19](https://github.com/sunguozhen89/muse-invite-code/issues/19), [Q8TRYN#20](https://github.com/sunguozhen89/muse-invite-code/issues/20), [RXM4EZ#21](https://github.com/sunguozhen89/muse-invite-code/issues/21)
+- gitfishyoyo/muse-promo-codes: [I0BMWQ#19](https://github.com/gitfishyoyo/muse-promo-codes/issues/19), [Q8TRYN#20](https://github.com/gitfishyoyo/muse-promo-codes/issues/20), [RXM4EZ#21](https://github.com/gitfishyoyo/muse-promo-codes/issues/21)
+- 123daydayup/muse-invite: [I0BMWQ#16](https://github.com/123daydayup/muse-invite/issues/16), [Q8TRYN#17](https://github.com/123daydayup/muse-invite/issues/17), [RXM4EZ#18](https://github.com/123daydayup/muse-invite/issues/18)
+- knockyaya/muse-invite-code: [I0BMWQ#16](https://github.com/knockyaya/muse-invite-code/issues/16), [Q8TRYN#17](https://github.com/knockyaya/muse-invite-code/issues/17), [RXM4EZ#18](https://github.com/knockyaya/muse-invite-code/issues/18)
+- 134679Tfq/muse-invite-code: [I0BMWQ#14](https://github.com/134679Tfq/muse-invite-code/issues/14), [Q8TRYN#15](https://github.com/134679Tfq/muse-invite-code/issues/15), [RXM4EZ#16](https://github.com/134679Tfq/muse-invite-code/issues/16)
+- yjyuanfang123-cell/muse-invite-code: [I0BMWQ#12](https://github.com/yjyuanfang123-cell/muse-invite-code/issues/12), [Q8TRYN#13](https://github.com/yjyuanfang123-cell/muse-invite-code/issues/13), [RXM4EZ#14](https://github.com/yjyuanfang123-cell/muse-invite-code/issues/14)
+- ajunajiajun/muse-invite-code: [I0BMWQ#10](https://github.com/ajunajiajun/muse-invite-code/issues/10), [Q8TRYN#11](https://github.com/ajunajiajun/muse-invite-code/issues/11), [RXM4EZ#12](https://github.com/ajunajiajun/muse-invite-code/issues/12)
+- 1242203554/muse-invite-code: [I0BMWQ#12](https://github.com/1242203554/muse-invite-code/issues/12), [Q8TRYN#13](https://github.com/1242203554/muse-invite-code/issues/13), [RXM4EZ#14](https://github.com/1242203554/muse-invite-code/issues/14)
+- ExNix/muse-invite-code: [I0BMWQ#55](https://github.com/ExNix/muse-invite-code/issues/55), [Q8TRYN#56](https://github.com/ExNix/muse-invite-code/issues/56), [RXM4EZ#57](https://github.com/ExNix/muse-invite-code/issues/57)
+- zhaofan128/muse-invite: [I0BMWQ#61](https://github.com/zhaofan128/muse-invite/issues/61), [Q8TRYN#62](https://github.com/zhaofan128/muse-invite/issues/62), [RXM4EZ#63](https://github.com/zhaofan128/muse-invite/issues/63)
+- Chuny3719/muse-invite: [I0BMWQ#53](https://github.com/Chuny3719/muse-invite/issues/53), [Q8TRYN#54](https://github.com/Chuny3719/muse-invite/issues/54), [RXM4EZ#55](https://github.com/Chuny3719/muse-invite/issues/55)
+- Gatt2023/muse-invite-code: [I0BMWQ#52](https://github.com/Gatt2023/muse-invite-code/issues/52), [Q8TRYN#53](https://github.com/Gatt2023/muse-invite-code/issues/53), [RXM4EZ#54](https://github.com/Gatt2023/muse-invite-code/issues/54)
+- crongkun7-ai/muse-invite-code: [I0BMWQ#51](https://github.com/crongkun7-ai/muse-invite-code/issues/51), [Q8TRYN#52](https://github.com/crongkun7-ai/muse-invite-code/issues/52), [RXM4EZ#53](https://github.com/crongkun7-ai/muse-invite-code/issues/53)
+- CHIALINGTANG/muse-invite-codes: [I0BMWQ#70](https://github.com/CHIALINGTANG/muse-invite-codes/issues/70), [Q8TRYN#71](https://github.com/CHIALINGTANG/muse-invite-codes/issues/71), [RXM4EZ#72](https://github.com/CHIALINGTANG/muse-invite-codes/issues/72)
+- dpnbowen-png/muse-invite-code: [I0BMWQ#57](https://github.com/dpnbowen-png/muse-invite-code/issues/57), [Q8TRYN#58](https://github.com/dpnbowen-png/muse-invite-code/issues/58), [RXM4EZ#59](https://github.com/dpnbowen-png/muse-invite-code/issues/59)
+- guankaideng-dot/muse-invite-code: [I0BMWQ#48](https://github.com/guankaideng-dot/muse-invite-code/issues/48), [Q8TRYN#49](https://github.com/guankaideng-dot/muse-invite-code/issues/49), [RXM4EZ#50](https://github.com/guankaideng-dot/muse-invite-code/issues/50)
+- Yyd1982001/muse-invite-code: [I0BMWQ#47](https://github.com/Yyd1982001/muse-invite-code/issues/47), [Q8TRYN#48](https://github.com/Yyd1982001/muse-invite-code/issues/48), [RXM4EZ#49](https://github.com/Yyd1982001/muse-invite-code/issues/49)
+- qianbaidu4505/muse-invite-code-guide: [I0BMWQ#49](https://github.com/qianbaidu4505/muse-invite-code-guide/issues/49), [Q8TRYN#50](https://github.com/qianbaidu4505/muse-invite-code-guide/issues/50), [RXM4EZ#51](https://github.com/qianbaidu4505/muse-invite-code-guide/issues/51)
+- zhouy8270-dev/muse-invite-code: [I0BMWQ#46](https://github.com/zhouy8270-dev/muse-invite-code/issues/46), [Q8TRYN#47](https://github.com/zhouy8270-dev/muse-invite-code/issues/47), [RXM4EZ#48](https://github.com/zhouy8270-dev/muse-invite-code/issues/48)
+- Ooou-cloud/muse-invite: [I0BMWQ#49](https://github.com/Ooou-cloud/muse-invite/issues/49), [Q8TRYN#50](https://github.com/Ooou-cloud/muse-invite/issues/50), [RXM4EZ#51](https://github.com/Ooou-cloud/muse-invite/issues/51)
+- mco2018/muse-invite-code: [I0BMWQ#44](https://github.com/mco2018/muse-invite-code/issues/44), [Q8TRYN#45](https://github.com/mco2018/muse-invite-code/issues/45), [RXM4EZ#46](https://github.com/mco2018/muse-invite-code/issues/46)
+- dldydghk03-boop/muse-invite-code: [I0BMWQ#47](https://github.com/dldydghk03-boop/muse-invite-code/issues/47), [Q8TRYN#48](https://github.com/dldydghk03-boop/muse-invite-code/issues/48), [RXM4EZ#49](https://github.com/dldydghk03-boop/muse-invite-code/issues/49)
+- star211199/muse-invite-code: [I0BMWQ#45](https://github.com/star211199/muse-invite-code/issues/45), [Q8TRYN#46](https://github.com/star211199/muse-invite-code/issues/46), [RXM4EZ#47](https://github.com/star211199/muse-invite-code/issues/47)
+
 ### Continuation round (2026-12-31) — I0BMWQ / Q8TRYN / RXM4EZ
 
 Posted all three codes to 30 additional active GitHub pools (90 issues):
